@@ -104,7 +104,7 @@ func extractTarGzImage(archivePath, dest string) (string, string, error) {
 				return "", "", err
 			}
 			out.Close()
-			imagePath, format = target, format
+			imagePath = target
 			continue
 		}
 		// qemu-server.conf — полезен для будущих проверок, сохраняем.
